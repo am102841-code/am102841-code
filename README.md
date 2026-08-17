@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 
 
 <!--
 **am102841-code/am102841-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
