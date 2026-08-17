@@ -1,5 +1,6 @@
 ## Hi, I'm am102841-code, 
 I update this page regularly to show my current projects and learning.  
+[Follow my Alternate GitHub Account](https://github.com/ankithamukund29-ai)
 
 - 🏰 [Dungeon Platformer](https://github.com/am102841-code/Dungeon-Platformer)
 - ♻️ [RecycleRight — Hackathon Project](https://github.com/am102841-code/Hackathon-Project)
